@@ -1,0 +1,1002 @@
+[
+  {
+    "uid": 4297343652,
+    "account_id": "13901424838",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQyNDgzOCwibmlja25hbWUiOiJtaW5oZHVj4oG1wrPCueKBueKBtSIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiOThjNDQxZTJjN2U1YjQ4N2QxNDUwMzZjNGI5YWM0YmYiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQzNjUyLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxMzk0fQ.EHb-oaoDPd0jyz318feEE9Aa7kHI1-70B_mYdkh-IJQ",
+    "name": "minhduc⁵³¹⁹⁵",
+    "password": "m_ZASFT_BY_SPIDEERIO_GAMING_RBJ71",
+    "date_time": "2025-11-19 10:23:16",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297343653,
+    "account_id": "13901424915",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQyNDkxNSwibmlja25hbWUiOiJtaW5oZHVjwrPCs-KBsOKBsMK5Iiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiI2MjE0YTU2MzA3MDljOTEzNzI0MGQzZGEyM2YzNDYwNyIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDM2NTMsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTEzOTR9.ajolSnJxBCAT78LlSvff2gZzspIjmbBATpYrITIeUS4",
+    "name": "minhduc³³⁰⁰¹",
+    "password": "m_Q5TB1_BY_SPIDEERIO_GAMING_03CEY",
+    "date_time": "2025-11-19 10:23:16",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297343654,
+    "account_id": "13901424939",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQyNDkzOSwibmlja25hbWUiOiJtaW5oZHVjwrnigbbigbXigbTigbYiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImU4M2ZiOWQ3YjEzNmIzOTcwN2MyZWQ0YWE2ODZmMjhlIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0MzY1NCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTM5NX0.hVdhycqsr0RT3tef_CH_pG0MWWG7icMILeauMYfxNGU",
+    "name": "minhduc¹⁶⁵⁴⁶",
+    "password": "m_I3ORT_BY_SPIDEERIO_GAMING_BNI2K",
+    "date_time": "2025-11-19 10:23:16",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297343753,
+    "account_id": "13901425465",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQyNTQ2NSwibmlja25hbWUiOiJtaW5oZHVj4oG0wrLigbXigbDigbAiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjhkY2M3NzM2ZDZkYzIyNTQwNjY0NTBmYTkxMWJiNmQ0IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0Mzc1MywicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTM5OX0.tq7bDmz-3IIGaK404eW3KMBUz35J2rP-L3NZ6D0CsEY",
+    "name": "minhduc⁴²⁵⁰⁰",
+    "password": "m_3J23J_BY_SPIDEERIO_GAMING_VPKT0",
+    "date_time": "2025-11-19 10:23:21",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297343767,
+    "account_id": "13901425469",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQyNTQ2OSwibmlja25hbWUiOiJtaW5oZHVj4oG34oG04oGw4oGw4oG1Iiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiJmZTE0NTgwZDk5Y2NlZGZhMDljYTIyYjFlY2YxYjliYyIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDM3NjcsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTEzOTl9.zTL1G360KqFHXbjIfKnxeiegSzW_DMkLmxEjQRa_uac",
+    "name": "minhduc⁷⁴⁰⁰⁵",
+    "password": "m_Q3YC1_BY_SPIDEERIO_GAMING_550ZJ",
+    "date_time": "2025-11-19 10:23:21",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297343769,
+    "account_id": "13901425492",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQyNTQ5Miwibmlja25hbWUiOiJtaW5oZHVj4oGw4oG54oG04oG3wrIiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjQ0MmI2OGYwODZiYmUzMmYzYzFjOWQ1ZjQ0OGFiMTlhIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0Mzc2OSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTQwMH0.DJeF6qcUeriO0B6ZUeCDF33lK_Ql498dtCVqOmWZCsI",
+    "name": "minhduc⁰⁹⁴⁷²",
+    "password": "m_3DOXP_BY_SPIDEERIO_GAMING_ZD0U9",
+    "date_time": "2025-11-19 10:23:21",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297343854,
+    "account_id": "13901426034",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQyNjAzNCwibmlja25hbWUiOiJtaW5oZHVj4oG04oG54oG04oG14oG1Iiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiJhYjliY2FmMzBhZTM4MDYxZGYxNGI0OTcxMjBiZDBjYiIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDM4NTQsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTE0MDV9.A8j6lYxaGqSXnRpaGMaR0Ucdg9xANiz8bxMFkGTF6Uw",
+    "name": "minhduc⁴⁹⁴⁵⁵",
+    "password": "m_BBHOY_BY_SPIDEERIO_GAMING_FA82Y",
+    "date_time": "2025-11-19 10:23:26",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297343862,
+    "account_id": "13901426053",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQyNjA1Mywibmlja25hbWUiOiJtaW5oZHVj4oG3wrnigbbCs8KyIiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiI2YTM0Yjc1MDY5ZDUyNTNkYzc5Y2U0NDJiODhkZTE1YSIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDM4NjIsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTE0MDV9.adnUF5evYGVv4wqXTc1Ytp2ETJyCJFHenEllrgXCRzQ",
+    "name": "minhduc⁷¹⁶³²",
+    "password": "m_BEKJR_BY_SPIDEERIO_GAMING_35BPV",
+    "date_time": "2025-11-19 10:23:26",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297343855,
+    "account_id": "13901426068",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQyNjA2OCwibmlja25hbWUiOiJtaW5oZHVj4oG34oG44oG44oG44oG2Iiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiI1M2I4ZjI0NzYyM2U1NzVmYzFlNGMyYzkwNDg5YWZhOCIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDM4NTUsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTE0MDV9.mZJTvvqpMYrdfH4Y5Bvc8XmUntvAd0wZOS_Su74b8qU",
+    "name": "minhduc⁷⁸⁸⁸⁶",
+    "password": "m_ZXPLH_BY_SPIDEERIO_GAMING_0KASL",
+    "date_time": "2025-11-19 10:23:27",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297343957,
+    "account_id": "13901426536",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQyNjUzNiwibmlja25hbWUiOiJtaW5oZHVj4oG14oG34oG44oG04oGwIiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiI4ZGU2YmE1ZWNjNWI0ZDlkMzA3MjU3MDA3NjEzYmFjNiIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDM5NTcsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTE0MTB9.T-wQMjz5Y-VkLKzifxpL0528pk4e28M7ksfRAUMSfL8",
+    "name": "minhduc⁵⁷⁸⁴⁰",
+    "password": "m_YH3D6_BY_SPIDEERIO_GAMING_Q6PB0",
+    "date_time": "2025-11-19 10:23:32",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297343970,
+    "account_id": "13901426566",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQyNjU2Niwibmlja25hbWUiOiJtaW5oZHVjwrLigbjCs-KBtcKzIiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiJkNWE3ZTQ5YzdiNTE3YTJhOWRkMjA2NWRiN2M0MThkOSIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDM5NzAsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTE0MTB9.8NzYONZ7OyDUXLo-hqT9aBcY5ytM6N0pLtIPvOKy5rs",
+    "name": "minhduc²⁸³⁵³",
+    "password": "m_3PJPA_BY_SPIDEERIO_GAMING_SB96W",
+    "date_time": "2025-11-19 10:23:32",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297343966,
+    "account_id": "13901426599",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQyNjU5OSwibmlja25hbWUiOiJtaW5oZHVj4oG5wrLigbbigbXCuSIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiNmUzMDllODYzOTNjNDQzMmVkZTkwOGM3NjQ4OTUxZDAiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQzOTY2LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNDExfQ.XROMYa_a5as0RhMNGPpHRbScfj2DiBwhYJt9gK692Mk",
+    "name": "minhduc⁹²⁶⁵¹",
+    "password": "m_UJ5XH_BY_SPIDEERIO_GAMING_JZEHZ",
+    "date_time": "2025-11-19 10:23:32",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297344047,
+    "account_id": "13901427038",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQyNzAzOCwibmlja25hbWUiOiJtaW5oZHVj4oG24oG54oG04oGw4oGwIiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiI0MWQ0ZmFkMGVkOWJjN2JlMDE3ZGQwNTU0MzA0MGU1OCIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDQwNDcsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTE0MTZ9.ChdcKwpflV3cejffw7xTYH_jFOu9HUaeHzzD3ospo40",
+    "name": "minhduc⁶⁹⁴⁰⁰",
+    "password": "m_UE5II_BY_SPIDEERIO_GAMING_JRJ8B",
+    "date_time": "2025-11-19 10:23:37",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297344032,
+    "account_id": "13901427057",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQyNzA1Nywibmlja25hbWUiOiJtaW5oZHVj4oG0wrLigbbCs-KBuCIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiYzEzMGQ1MzkyMGM5OWM1MTNiYjE4MGJmNjUyZDg1NzAiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ0MDMyLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNDE2fQ.acvtJ0az2wpqZmB4URlJP5aJra60VVk-D0hWRZ6SWqE",
+    "name": "minhduc⁴²⁶³⁸",
+    "password": "m_RGU6G_BY_SPIDEERIO_GAMING_5JMZH",
+    "date_time": "2025-11-19 10:23:38",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297344040,
+    "account_id": "13901427082",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQyNzA4Miwibmlja25hbWUiOiJtaW5oZHVj4oG34oG24oG0wrLigbYiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjRjMjEzNGExM2Q0ZjE4NzUzNjY4Y2M5NzUyZGViMmNlIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NDA0MCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTQxNn0.bDqX8ZHsPocc3fH9husFl3J0iRLMXeAyDdPgo_155MM",
+    "name": "minhduc⁷⁶⁴²⁶",
+    "password": "m_PWV9A_BY_SPIDEERIO_GAMING_I2O95",
+    "date_time": "2025-11-19 10:23:38",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297344130,
+    "account_id": "13901427448",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQyNzQ0OCwibmlja25hbWUiOiJtaW5oZHVj4oG4wrnCsuKBt-KBuSIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiMTg1MjRmMTUwYWM4NmE5NzkzYjExYmRkYTU0YmMxODEiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ0MTMwLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNDIxfQ.x3bQlddQSrpvTwXFKzTkMH1CIGrUEVYxRHF_zvrhEDU",
+    "name": "minhduc⁸¹²⁷⁹",
+    "password": "m_WNRJI_BY_SPIDEERIO_GAMING_N0FIK",
+    "date_time": "2025-11-19 10:23:42",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297344138,
+    "account_id": "13901427456",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQyNzQ1Niwibmlja25hbWUiOiJtaW5oZHVj4oGw4oG14oG14oG04oG3Iiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiI1ZTE0ZjE0ZTlkMWUwYTM0NWRkYjIzOGIyMjY0OWM2MSIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDQxMzgsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTE0MjF9.DhXIDqSWbc5VKVMMM8MSMIc9iqVyJIha4SXPpo8ac_I",
+    "name": "minhduc⁰⁵⁵⁴⁷",
+    "password": "m_0CZM5_BY_SPIDEERIO_GAMING_NCEML",
+    "date_time": "2025-11-19 10:23:42",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297344148,
+    "account_id": "13901427546",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQyNzU0Niwibmlja25hbWUiOiJtaW5oZHVj4oG24oGwwrLCssK5Iiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiIwMWZhMmNlMDBiZGZjZTFlMjM2NTI3MDRkYzAzM2NkNCIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDQxNDgsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTE0MjJ9.xGyH12IYFjEfl8l3dY-jlmih-i5usS7X0m3i7m9oPvU",
+    "name": "minhduc⁶⁰²²¹",
+    "password": "m_DIT0N_BY_SPIDEERIO_GAMING_XWDAA",
+    "date_time": "2025-11-19 10:23:44",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297344239,
+    "account_id": "13901427924",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQyNzkyNCwibmlja25hbWUiOiJtaW5oZHVjwrPCucKywrnigbciLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjdjMzZjZGEyZjhkZTEwOTk1ZjY0NGE3MWE2MjQzYzAwIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NDIzOSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTQyNn0.W69MfJsGbBIDw9mf1pRfMW1cyN1qm1Q5_Ynn2jxMM9c",
+    "name": "minhduc³¹²¹⁷",
+    "password": "m_7H6UE_BY_SPIDEERIO_GAMING_6D76E",
+    "date_time": "2025-11-19 10:23:48",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297344232,
+    "account_id": "13901427970",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQyNzk3MCwibmlja25hbWUiOiJtaW5oZHVj4oG24oG04oG34oG0wrIiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImU4ZmVlYjJhMDlkNWM2ZGMwZjllZWRjN2U4NzAyZGQxIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NDIzMiwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTQyNn0.9ngEJV0GcdyWtjxjc2hgzukvB-vwhhfzK0Eq3Pr7QgY",
+    "name": "minhduc⁶⁴⁷⁴²",
+    "password": "m_8T2ES_BY_SPIDEERIO_GAMING_BKIBQ",
+    "date_time": "2025-11-19 10:23:48",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297344535,
+    "account_id": "13901429627",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQyOTYyNywibmlja25hbWUiOiJtaW5oZHVjwrLigbDigbbigbXigbciLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImI0YjE3N2VhYWM2MTlmNzAxNDNkODE3OTQ3ZGViODc1IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NDUzNSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTQ0M30.IZq4I5M2iV1-oTfkbJKVy0sNTjBUUZeti4RPqpoUZnE",
+    "name": "minhduc²⁰⁶⁵⁷",
+    "password": "m_QE6WN_BY_SPIDEERIO_GAMING_RELH2",
+    "date_time": "2025-11-19 10:24:05",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297344568,
+    "account_id": "13901429683",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQyOTY4Mywibmlja25hbWUiOiJtaW5oZHVj4oG24oG54oGw4oG0wrMiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjIxMTg0YzQyMDhmYmRiMjE3M2VmYTc1YTkzYmJjYjJiIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NDU2OCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTQ0NH0.OV2iiCSwlQKQcqRroKN5TRf9UnJgVmR0Iab0YURL0Ws",
+    "name": "minhduc⁶⁹⁰⁴³",
+    "password": "m_X4VQC_BY_SPIDEERIO_GAMING_QAI2I",
+    "date_time": "2025-11-19 10:24:06",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297344602,
+    "account_id": "13901429870",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQyOTg3MCwibmlja25hbWUiOiJtaW5oZHVj4oG34oG24oG3wrnigbQiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjllY2EyNGQ0MTc4Zjc0OTQ4ODMyMjEyYTgxMGY4YjA5IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NDYwMiwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTQ0Nn0.uCmgTugIqTfrqkFhu2Whf5z-5HuszotIYk_oWRBbtus",
+    "name": "minhduc⁷⁶⁷¹⁴",
+    "password": "m_YACQA_BY_SPIDEERIO_GAMING_8OLRH",
+    "date_time": "2025-11-19 10:24:08",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297344648,
+    "account_id": "13901430153",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzMDE1Mywibmlja25hbWUiOiJtaW5oZHVjwrnCueKBsMK54oG1Iiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiJkYzg3MzNkMDlhMmYzODY0MTQzNDUxMDBlZjRkZTM1ZSIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDQ2NDgsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTE0NDl9.9_u-78fZODk_lhKoq1Mz2ab3SMI9FAH2NOYYus9ZtOo",
+    "name": "minhduc¹¹⁰¹⁵",
+    "password": "m_WT18W_BY_SPIDEERIO_GAMING_JC7B5",
+    "date_time": "2025-11-19 10:24:11",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297344660,
+    "account_id": "13901430187",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzMDE4Nywibmlja25hbWUiOiJtaW5oZHVj4oG04oGw4oG54oG04oG1Iiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiI0NjAzMWJiN2E3NDkwN2FmNGY1YmY1MDIwMWE1YmU2ZCIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDQ2NjAsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTE0NDl9.URbx3xvGBREJpHRmMsiAGUdR-Y80el14HK_mNL3TDY8",
+    "name": "minhduc⁴⁰⁹⁴⁵",
+    "password": "m_BXAIL_BY_SPIDEERIO_GAMING_9LCIN",
+    "date_time": "2025-11-19 10:24:11",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297344695,
+    "account_id": "13901430401",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzMDQwMSwibmlja25hbWUiOiJtaW5oZHVj4oG34oG3wrPigbXigbciLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6Ijk2MGI0YmEzMmE3Mjc3YTVmMGU2OTEwZDZkNWFmZTRlIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NDY5NSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTQ1Mn0.bex6EW45BGQCuFRiOclTCBVqaz7Oc9irlFDatUsw3iM",
+    "name": "minhduc⁷⁷³⁵⁷",
+    "password": "m_7AXY7_BY_SPIDEERIO_GAMING_5G7KO",
+    "date_time": "2025-11-19 10:24:13",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297344758,
+    "account_id": "13901430619",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzMDYxOSwibmlja25hbWUiOiJtaW5oZHVj4oG44oG2wrnigbbigbYiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjllNjhiOTUxM2NiMWMxNmRmMGRjNDgzNTNiZGI5ZDM1IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NDc1OCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTQ1NH0.Tt-RSL80nkpCcZzdLUBiR6xBd9_8ByPCOnkL6J_y5lY",
+    "name": "minhduc⁸⁶¹⁶⁶",
+    "password": "m_ZB8EY_BY_SPIDEERIO_GAMING_ZZ6K0",
+    "date_time": "2025-11-19 10:24:16",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297344761,
+    "account_id": "13901430687",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzMDY4Nywibmlja25hbWUiOiJtaW5oZHVjwrnCueKBtcKy4oG3Iiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiIxNzJlMmQ3MTBlZThkN2YzZmE2YzBlODdlMjhmZDIyNiIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDQ3NjEsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTE0NTV9.rz-4PbBvQ7smhttihYNy9UAgfQMkh_bSOScWZdQ5O0M",
+    "name": "minhduc¹¹⁵²⁷",
+    "password": "m_BAA09_BY_SPIDEERIO_GAMING_MHTAB",
+    "date_time": "2025-11-19 10:24:16",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297344807,
+    "account_id": "13901430864",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzMDg2NCwibmlja25hbWUiOiJtaW5oZHVj4oG0wrPigbfigbXigbkiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjYxM2UwZDVlOTYyYWMxZDYyNGNhZWY5ZjA3M2QwYWU0IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NDgwNywicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTQ1N30.8DAyNUp9g3J_0WXY9HcVoTTpi-irGX9_Fm1-BdaPIu4",
+    "name": "minhduc⁴³⁷⁵⁹",
+    "password": "m_1GQMY_BY_SPIDEERIO_GAMING_83J3F",
+    "date_time": "2025-11-19 10:24:18",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297344882,
+    "account_id": "13901431170",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzMTE3MCwibmlja25hbWUiOiJtaW5oZHVjwrLigbDigbbigbTCsiIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiY2VkYTg2NmMyYTgwYTY1YTMxOGZlMTM0Y2Q5NTE1YTAiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ0ODgyLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNDYwfQ.bTCagqDAAMRctDmekGh8qpgDqyWdP1coGI70KRevVrM",
+    "name": "minhduc²⁰⁶⁴²",
+    "password": "m_F25XZ_BY_SPIDEERIO_GAMING_6AGC1",
+    "date_time": "2025-11-19 10:24:22",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297344868,
+    "account_id": "13901431206",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzMTIwNiwibmlja25hbWUiOiJtaW5oZHVj4oGw4oG3wrLigbfCsyIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiODdkOTFlY2MzNGE0NmUyMTZjNGIwZWU0ZmVlNzA3ZGUiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ0ODY4LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNDYxfQ.bw-DlF8p6T21_Q1rc_0M2Zl3JVBp_WaC9FqoLDchJnU",
+    "name": "minhduc⁰⁷²⁷³",
+    "password": "m_F8I4M_BY_SPIDEERIO_GAMING_UR8DW",
+    "date_time": "2025-11-19 10:24:22",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297344943,
+    "account_id": "13901431420",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzMTQyMCwibmlja25hbWUiOiJtaW5oZHVjwrPCueKBtsKzwrkiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjllNGYwODU4YWI1NWQzOTE3NmRiYjFlOWE4ZTA2M2VkIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NDk0MywicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTQ2M30.ucG5UI5ZEX6JmD92pEk1ampcrRyV93yF24Tg9SUCXro",
+    "name": "minhduc³¹⁶³¹",
+    "password": "m_P3526_BY_SPIDEERIO_GAMING_NOHUA",
+    "date_time": "2025-11-19 10:24:24",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297344993,
+    "account_id": "13901431704",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzMTcwNCwibmlja25hbWUiOiJtaW5oZHVj4oG2wrLigbfigbjigbYiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImFhNGViYzQyYzBmNGQ5NTJhNjZlYjAzNDFiYjczYTAxIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NDk5MywicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTQ2Nn0.tTTf7INjcXMCOH-ys2VLdiPyoerpvBB3xHJc3nU-4ZM",
+    "name": "minhduc⁶²⁷⁸⁶",
+    "password": "m_AFW3Y_BY_SPIDEERIO_GAMING_6LII2",
+    "date_time": "2025-11-19 10:24:27",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297345012,
+    "account_id": "13901431729",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzMTcyOSwibmlja25hbWUiOiJtaW5oZHVj4oG54oG2wrnigbDigbUiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjIxNmMwZmI3MDI3ODliMzQ3ZGNlM2FmMDdjZWM2ZTM5IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NTAxMiwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTQ2Nn0.A1tsUHvpU6C9QRsgEVrETOmQLY0DfdL6iuK_uSBpsTE",
+    "name": "minhduc⁹⁶¹⁰⁵",
+    "password": "m_AW01E_BY_SPIDEERIO_GAMING_ZYU1W",
+    "date_time": "2025-11-19 10:24:28",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297345048,
+    "account_id": "13901431886",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzMTg4Niwibmlja25hbWUiOiJtaW5oZHVj4oG44oG14oG14oGwwrIiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjVkMmMwOTdjMmJkM2JlMzE5N2ZmZTUwZDRmNWI4ZWU0IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NTA0OCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTQ2OH0.X-3Sgw-WlZaZsmGFz3tl0mI0bdtvunmyBrIuVSVzkZQ",
+    "name": "minhduc⁸⁵⁵⁰²",
+    "password": "m_I4MS1_BY_SPIDEERIO_GAMING_YNMZZ",
+    "date_time": "2025-11-19 10:24:30",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297345111,
+    "account_id": "13901432230",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzMjIzMCwibmlja25hbWUiOiJtaW5oZHVjwrnigbfigbjCucKzIiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiI1MmFmNTFiZTY2ZWNkNzI4MzViZjRlNWEzZTkzMDY0NyIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDUxMTEsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTE0NzF9.wwH-2W1GjiGKc_cZJQHFJlvHkfNjEKUuj_TvmZHZZiM",
+    "name": "minhduc¹⁷⁸¹³",
+    "password": "m_EYL5K_BY_SPIDEERIO_GAMING_Z7631",
+    "date_time": "2025-11-19 10:24:33",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297345103,
+    "account_id": "13901432277",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzMjI3Nywibmlja25hbWUiOiJtaW5oZHVj4oGwwrPCueKBtuKBtCIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiZmY3NGY2ZTU4Mzk1ZGQ0ZTJiMDM0YWU1NzgyOTJlZDQiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ1MTAzLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNDcyfQ.Ri5K23E5-EKRtCYrH7BK_rCAhbTirUrRz36j55XLcuo",
+    "name": "minhduc⁰³¹⁶⁴",
+    "password": "m_OCJC4_BY_SPIDEERIO_GAMING_658LO",
+    "date_time": "2025-11-19 10:24:34",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297345130,
+    "account_id": "13901432418",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzMjQxOCwibmlja25hbWUiOiJtaW5oZHVj4oG1wrPigbXCs-KBtSIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiOThkMDEzNzNiNmFjMzUwNjY0NzZhOTI5YjE2MDk5NWEiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ1MTMwLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNDc0fQ.R33gzFEwjmSZkGOuJgW2jT-vmnUT77XRqxUVjC3piY4",
+    "name": "minhduc⁵³⁵³⁵",
+    "password": "m_WW0D2_BY_SPIDEERIO_GAMING_2E7DS",
+    "date_time": "2025-11-19 10:24:35",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297345195,
+    "account_id": "13901432663",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzMjY2Mywibmlja25hbWUiOiJtaW5oZHVj4oG04oG34oG44oG34oG4Iiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiJmMDU2NWJmYmFiZWVkODdjM2U2NTQ0NTgyNDdkNGZiOCIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDUxOTUsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTE0Nzd9.LuhN8QHEBYEeL1TuMawct2syOeHfqjSQ5xHxgJ7fPVM",
+    "name": "minhduc⁴⁷⁸⁷⁸",
+    "password": "m_POJDA_BY_SPIDEERIO_GAMING_YROGQ",
+    "date_time": "2025-11-19 10:24:39",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297345194,
+    "account_id": "13901432670",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzMjY3MCwibmlja25hbWUiOiJtaW5oZHVjwrPCsuKBtOKBucK5Iiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiI5NDA2ZmFmZmU0NTNkNjlmZjYxMjRlZGIyMmViZDk4OCIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDUxOTQsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTE0Nzd9.iunyY5R1EU_0CqfXKurhRNMl47oGlxI7H5PIzt61piw",
+    "name": "minhduc³²⁴⁹¹",
+    "password": "m_1RIRV_BY_SPIDEERIO_GAMING_3TET5",
+    "date_time": "2025-11-19 10:24:39",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297345710,
+    "account_id": "13901435078",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzNTA3OCwibmlja25hbWUiOiJtaW5oZHVjwrPigbnigbjCssKyIiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiI3OTEyZmE1ZjNjNjBlYmQ2M2QyNjdmYzYzZjUxYjZhOSIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDU3MTAsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTE1MDR9.3yTlnUKjLKJVqD52z7aS4s9F29_6_QFfE6LY5_Hmvtg",
+    "name": "minhduc³⁹⁸²²",
+    "password": "m_UXSEV_BY_SPIDEERIO_GAMING_EUA14",
+    "date_time": "2025-11-19 10:25:06",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297345731,
+    "account_id": "13901435208",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzNTIwOCwibmlja25hbWUiOiJtaW5oZHVj4oG54oG34oG0wrPCsyIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiNWE2MWVjOGFjN2UyOGMxYzA1NzQ4ZmVlYTY0YWE2ODIiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ1NzMxLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNTA2fQ.MWqgTUuJn9MMLClrnD0_aRn2vOLXt15LygmlpF4wYU0",
+    "name": "minhduc⁹⁷⁴³³",
+    "password": "m_KF0LE_BY_SPIDEERIO_GAMING_NJIX7",
+    "date_time": "2025-11-19 10:25:07",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297345779,
+    "account_id": "13901435356",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzNTM1Niwibmlja25hbWUiOiJtaW5oZHVj4oG04oGw4oG14oGwwrMiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6Ijk2MDVlZjMyYTcyOGYzZjA3NWNkYzU3NTdhYWE0OWI0IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NTc3OSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTUwOH0.wABbcTrzFFRcTEEauB_npxjWw818NXHNNphuabUURGM",
+    "name": "minhduc⁴⁰⁵⁰³",
+    "password": "m_HLWCJ_BY_SPIDEERIO_GAMING_33JGS",
+    "date_time": "2025-11-19 10:25:09",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297345795,
+    "account_id": "13901435449",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzNTQ0OSwibmlja25hbWUiOiJtaW5oZHVjwrnigbnigbbigbbigbciLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjNhMDZiNjZiMTUwY2ExYmFhMGUxODM2YjZjODE0M2JjIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NTc5NSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTUwOX0.khiTMVpoj-Zky8yXDGGYSY4usXkwUknQGgKgYDutCB0",
+    "name": "minhduc¹⁹⁶⁶⁷",
+    "password": "m_WRCG1_BY_SPIDEERIO_GAMING_IDQ3K",
+    "date_time": "2025-11-19 10:25:10",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297345850,
+    "account_id": "13901435649",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzNTY0OSwibmlja25hbWUiOiJtaW5oZHVj4oG5wrnCueKBsOKBsCIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiNDM5N2VhN2VhYWJlMmExNWE0ZDZiMTA4MjQzMThkYjkiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ1ODUwLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNTExfQ.1W9k-eorRl67IelWe8arJ-ZeG_KC1DHt_8w7XnzX6WQ",
+    "name": "minhduc⁹¹¹⁰⁰",
+    "password": "m_DT4JB_BY_SPIDEERIO_GAMING_XZ5WV",
+    "date_time": "2025-11-19 10:25:13",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297345891,
+    "account_id": "13901435861",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzNTg2MSwibmlja25hbWUiOiJtaW5oZHVj4oG54oG5wrnigbjCuSIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiZDU5ZDE5NTQzNTVkMGYxNTlhNTM0ZWU1NzU0NGEyYzQiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ1ODkxLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNTEzfQ.HCjlx8BMT67cOiZTh5YYcM-rwpP2b0pbFw2bDpVWCs0",
+    "name": "minhduc⁹⁹¹⁸¹",
+    "password": "m_BUQ0N_BY_SPIDEERIO_GAMING_G496M",
+    "date_time": "2025-11-19 10:25:15",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297345918,
+    "account_id": "13901435951",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzNTk1MSwibmlja25hbWUiOiJtaW5oZHVj4oGwwrPCueKBtuKBtiIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiODczZDgzZGUzNTdlMDc1YzgxMTdlOGE3YzU0MTdjY2UiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ1OTE4LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNTE0fQ.IQaKAOYT83QXHxVZ8pEDGK2CIe99sFhTHOqaCLTd2Is",
+    "name": "minhduc⁰³¹⁶⁶",
+    "password": "m_IY4FA_BY_SPIDEERIO_GAMING_QVXDG",
+    "date_time": "2025-11-19 10:25:16",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297345954,
+    "account_id": "13901436082",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzNjA4Miwibmlja25hbWUiOiJtaW5oZHVj4oG44oGwwrnCsuKBtCIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiZTdiODE1MzQ3YWFjYTc2ZWIwNDI4ODExM2QzNWQxNGIiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ1OTU0LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNTE2fQ.bGq8H9CUHEQ5uqCNKoAEO9p4iY_A3Xn3ss-PYIv_5nc",
+    "name": "minhduc⁸⁰¹²⁴",
+    "password": "m_DZGW0_BY_SPIDEERIO_GAMING_ZEGIO",
+    "date_time": "2025-11-19 10:25:18",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297346008,
+    "account_id": "13901436311",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzNjMxMSwibmlja25hbWUiOiJtaW5oZHVj4oG0wrPCueKBtOKBuSIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiNzM5YzIyOWNjM2RiZWVkNmY2MTZkMzg5M2QyYWRmOTAiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ2MDA4LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNTE5fQ.TTbc-PZxhYC3p79WslZRaIY7jXg7XFuaMuj-C8iPILo",
+    "name": "minhduc⁴³¹⁴⁹",
+    "password": "m_MFUAC_BY_SPIDEERIO_GAMING_XGUA4",
+    "date_time": "2025-11-19 10:25:20",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297346030,
+    "account_id": "13901436388",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzNjM4OCwibmlja25hbWUiOiJtaW5oZHVj4oG04oG0wrLigbjigbciLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjdhZjk2Y2Q2YmFhMDc2MTg4Nzg5M2IzZjVlNTRhN2E3IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NjAzMCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTUyMH0.SwAIhEDRwsokHitcfpCLwpH0MfRizNyCHQ_7pwyx_rU",
+    "name": "minhduc⁴⁴²⁸⁷",
+    "password": "m_Y0306_BY_SPIDEERIO_GAMING_FW5QV",
+    "date_time": "2025-11-19 10:25:21",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297346069,
+    "account_id": "13901436557",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzNjU1Nywibmlja25hbWUiOiJtaW5oZHVj4oG0wrPCssKzwrIiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjIxZjlhMWNjZDY2YmE4MmIwMDU0NDhiNGI4MzUxMDFiIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NjA2OSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTUyMn0.NARtJIY8XycI9PHeFVsi5QzMWuVURjnN3KTQOjHiNmA",
+    "name": "minhduc⁴³²³²",
+    "password": "m_WV8MH_BY_SPIDEERIO_GAMING_WU4F8",
+    "date_time": "2025-11-19 10:25:24",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297346140,
+    "account_id": "13901436775",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzNjc3NSwibmlja25hbWUiOiJtaW5oZHVj4oGw4oG14oG34oG14oG4Iiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiIwNTIyYzYxMWUzMDgyYTMxYTMxNmExOTliNDU4NWMxMCIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDYxNDAsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTE1MjV9.TuQ9L36MS3-bZLR74qL-A0pza4nOZvFhaew8soIIHSs",
+    "name": "minhduc⁰⁵⁷⁵⁸",
+    "password": "m_OY1UZ_BY_SPIDEERIO_GAMING_MX9BU",
+    "date_time": "2025-11-19 10:25:26",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297346155,
+    "account_id": "13901436830",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzNjgzMCwibmlja25hbWUiOiJtaW5oZHVj4oG24oG24oG24oG54oG5Iiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiJjNzEwNjI3MzgxYTA1YTc2MjEyNGMyYTQyYWMzYzg1OCIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDYxNTUsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTE1MjV9.1FDiLoLvczMGmyym5rjmRwXFT4VADcYaGN3e-nvcZeE",
+    "name": "minhduc⁶⁶⁶⁹⁹",
+    "password": "m_I5JAW_BY_SPIDEERIO_GAMING_27UJ6",
+    "date_time": "2025-11-19 10:25:27",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297346198,
+    "account_id": "13901436975",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzNjk3NSwibmlja25hbWUiOiJtaW5oZHVj4oG14oG34oG04oG1wrkiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImJiNzE5ZThlYTFkNDY3ZDc0MmQ2ZTdhNDQ3N2JiNzMxIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NjE5OCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTUyN30.LKyruLow6zRkUbKx9BlUUX7wDvPqbhV2KzTq6BHZwyc",
+    "name": "minhduc⁵⁷⁴⁵¹",
+    "password": "m_4CQFW_BY_SPIDEERIO_GAMING_ZAR7D",
+    "date_time": "2025-11-19 10:25:29",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297346246,
+    "account_id": "13901437268",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzNzI2OCwibmlja25hbWUiOiJtaW5oZHVj4oG54oG4wrnCs-KBtSIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiMmE1YjI2YmYxMzJmZjEzMTlmZTMxNTBiNmVjMTFhNzciLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ2MjQ2LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNTMwfQ.ra7NrMMesIbpBPU9GSi1xK4n1b133AIHoRFQ9ac2kyU",
+    "name": "minhduc⁹⁸¹³⁵",
+    "password": "m_GD804_BY_SPIDEERIO_GAMING_Z5KZW",
+    "date_time": "2025-11-19 10:25:32",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297346265,
+    "account_id": "13901437374",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzNzM3NCwibmlja25hbWUiOiJtaW5oZHVj4oG5wrLCsuKBsOKBtCIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiYzkwMzU5NzBjZTE2MjAzMTZkOTA2ZDhkZDg0ZmY2OGEiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ2MjY1LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNTMxfQ.qWaJn3liyZZQ6vtTBNn-lXIbxvXjE-OnUqBo-HLqou4",
+    "name": "minhduc⁹²²⁰⁴",
+    "password": "m_8PAS1_BY_SPIDEERIO_GAMING_A8K6N",
+    "date_time": "2025-11-19 10:25:33",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297346303,
+    "account_id": "13901437481",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzNzQ4MSwibmlja25hbWUiOiJtaW5oZHVjwrnigbbigbTigbDigbQiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjZhYjU3MWYyZTRiNTVkM2JjYWZkMTI0NzMzYmJjMWM0IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NjMwMywicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTUzMn0.AiK7nyzpXIRLqyg8hDCTA9LxvCUmcw6HMO_IndpBYDM",
+    "name": "minhduc¹⁶⁴⁰⁴",
+    "password": "m_5ZSO4_BY_SPIDEERIO_GAMING_BTV5G",
+    "date_time": "2025-11-19 10:25:34",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297346348,
+    "account_id": "13901437766",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzNzc2Niwibmlja25hbWUiOiJtaW5oZHVjwrPigbnigbnigbXigbAiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjViMTFkMjhlNjYzZGZhMGRiNDVkZmQxYTVkMGJkYTZiIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NjM0OCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTUzNX0.lT0cJShbCmjVNawHb_FW_3fGX8IN0_PeKPIIwvK-wYs",
+    "name": "minhduc³⁹⁹⁵⁰",
+    "password": "m_2M1R0_BY_SPIDEERIO_GAMING_6SEHJ",
+    "date_time": "2025-11-19 10:25:37",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297346372,
+    "account_id": "13901437884",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzNzg4NCwibmlja25hbWUiOiJtaW5oZHVjwrPCs8Kz4oG24oG3Iiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiI2ZDYyYjZmZGZiM2VjNTQ0ZWEwMzk3ZmEwZWExNjYzZiIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDYzNzIsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTE1Mzd9.jAlODW10bAskfzV_SLkgrLkNNozZcC2rlH9sq46k2H4",
+    "name": "minhduc³³³⁶⁷",
+    "password": "m_SALNB_BY_SPIDEERIO_GAMING_RHF3K",
+    "date_time": "2025-11-19 10:25:38",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297346392,
+    "account_id": "13901437919",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQzNzkxOSwibmlja25hbWUiOiJtaW5oZHVj4oG34oG04oG4wrLigbgiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6Ijk2NzI3MTQ2ODZkMjJhOTBhMGIzNGRmNTIxNDc3ODc2IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NjM5MiwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTUzN30.-9eSV72sP67oJpfS-hSdHqjLeqLtYnMX1koClnI9FA8",
+    "name": "minhduc⁷⁴⁸²⁸",
+    "password": "m_0TK4D_BY_SPIDEERIO_GAMING_7D2FZ",
+    "date_time": "2025-11-19 10:25:39",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297346826,
+    "account_id": "13901440452",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0MDQ1Miwibmlja25hbWUiOiJtaW5oZHVj4oG04oG04oG5wrPigbYiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImFlM2U2ZWRkYjViZDM4YWZmOWE3OGQ3ODAwNmNhZGE5IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NjgyNiwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTU2NH0.wBGs-cguPCMA-BIK7VH3sxfZMgLdROqANniAXLIOuH8",
+    "name": "minhduc⁴⁴⁹³⁶",
+    "password": "m_VP66F_BY_SPIDEERIO_GAMING_KI7V1",
+    "date_time": "2025-11-19 10:26:06",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297346831,
+    "account_id": "13901440457",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0MDQ1Nywibmlja25hbWUiOiJtaW5oZHVjwrPigbXigbjigbjigbUiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjAzYTg1MWEwY2IwNjBjNTNiNTVjMzkyOTM4YWE4NThjIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NjgzMSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTU2NH0.qT9p1-enwLDgKAEdhSpUldtu0ernjGc7OCCrLUyjtME",
+    "name": "minhduc³⁵⁸⁸⁵",
+    "password": "m_D5P0J_BY_SPIDEERIO_GAMING_Y0Y1D",
+    "date_time": "2025-11-19 10:26:06",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297346875,
+    "account_id": "13901440547",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0MDU0Nywibmlja25hbWUiOiJtaW5oZHVjwrnigbfigbnigbXigbYiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjM5ZWRlN2IyMTQ3ZTRkNzZmNjExMGYwMjUwNmZjZTQ3IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0Njg3NSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTU2NX0.AAokvoubMJMqjs1d-ztgrCkzaxHaUByPf1fA5YqBrRA",
+    "name": "minhduc¹⁷⁹⁵⁶",
+    "password": "m_55B6R_BY_SPIDEERIO_GAMING_RSRWF",
+    "date_time": "2025-11-19 10:26:07",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297346946,
+    "account_id": "13901440935",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0MDkzNSwibmlja25hbWUiOiJtaW5oZHVj4oG24oG4wrLigbbigbUiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjM4YzllNTgwOTE4MWRmOGZhOWMyYTQ4MmY5ZTAzYWVlIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0Njk0NiwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTU2OX0.1DNCwWV4d1LVsJiE6tVNHXtFbvwgewhuGVx7XPbZREw",
+    "name": "minhduc⁶⁸²⁶⁵",
+    "password": "m_A7DE2_BY_SPIDEERIO_GAMING_NT4UJ",
+    "date_time": "2025-11-19 10:26:11",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297346962,
+    "account_id": "13901441042",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0MTA0Miwibmlja25hbWUiOiJtaW5oZHVj4oG24oG24oGwwrnigbciLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImI3ZTU0NzhjMjFjODhkMzlhMGIwNjgwY2Q4ODU1YzJlIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0Njk2MiwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTU3MH0.yAbvMmxYGE6WSWVYXRkLdWO5lyRfPoKlpM9g_TULOO8",
+    "name": "minhduc⁶⁶⁰¹⁷",
+    "password": "m_U3LK1_BY_SPIDEERIO_GAMING_T9F1N",
+    "date_time": "2025-11-19 10:26:12",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297346955,
+    "account_id": "13901441067",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0MTA2Nywibmlja25hbWUiOiJtaW5oZHVj4oG2wrLCs-KBtuKBuCIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiMjAzMmVmODdhYTc3YjY2ZTY1OWFlYzljN2M1ZjBlN2IiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ2OTU1LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNTcwfQ.26rq2Zd4NFNSxw1DZeLuFHDFIFC7BxNohiziRIwMs2g",
+    "name": "minhduc⁶²³⁶⁸",
+    "password": "m_77924_BY_SPIDEERIO_GAMING_PNNZ1",
+    "date_time": "2025-11-19 10:26:12",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297347024,
+    "account_id": "13901441375",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0MTM3NSwibmlja25hbWUiOiJtaW5oZHVj4oG24oG24oG34oG1wrMiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjA5MTQyMmE1YjEwZmI5OGMyNmJkNjNkNmQxMTQxZDFhIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NzAyNCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTU3NH0.Haivi04kqHZ6dBu0703CG9CBwnLQTyDdn2R3iMRo1Gc",
+    "name": "minhduc⁶⁶⁷⁵³",
+    "password": "m_L6X3O_BY_SPIDEERIO_GAMING_5JVCT",
+    "date_time": "2025-11-19 10:26:15",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297347052,
+    "account_id": "13901441498",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0MTQ5OCwibmlja25hbWUiOiJtaW5oZHVj4oG14oG3wrPigbnigbciLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjZmN2IyYjczZWM1YTEzMGNmZGY1ODc0MDVlMTJmNjA1IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NzA1MiwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTU3NX0.vfesc7E4Jh40g-KYVPFp_ry9iF-H3_LUM3T1e_CfgAU",
+    "name": "minhduc⁵⁷³⁹⁷",
+    "password": "m_V7Z0W_BY_SPIDEERIO_GAMING_7D7FH",
+    "date_time": "2025-11-19 10:26:17",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297347053,
+    "account_id": "13901441547",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0MTU0Nywibmlja25hbWUiOiJtaW5oZHVj4oG0wrnCsuKBuOKBtSIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiMjc4YTZmYjE0YzQ1YWUxNmU4ODkzNzg4YjU0MDA5OTQiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ3MDUzLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNTc2fQ.3FMwYnvFaPDThpjqmfEmPKSqy9bE7KsX38l3pscZlHY",
+    "name": "minhduc⁴¹²⁸⁵",
+    "password": "m_A8BR3_BY_SPIDEERIO_GAMING_ZCLM9",
+    "date_time": "2025-11-19 10:26:18",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297347118,
+    "account_id": "13901441849",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0MTg0OSwibmlja25hbWUiOiJtaW5oZHVj4oG14oG14oG5wrnCsyIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiNWI4ZDIzMDFiNjJmYjJhYTQ5ZTQxNjk3MjA0ZDUzZDMiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ3MTE4LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNTc5fQ.Mble8hE72d_f8w1PpBlFe4ErdcEn3zgeth47BjSiYkg",
+    "name": "minhduc⁵⁵⁹¹³",
+    "password": "m_QI90T_BY_SPIDEERIO_GAMING_BUEAK",
+    "date_time": "2025-11-19 10:26:21",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297347142,
+    "account_id": "13901441964",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0MTk2NCwibmlja25hbWUiOiJtaW5oZHVj4oGw4oGw4oG34oG0wrIiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjJjYmQzMjM5NjE0MjJlZGQ1YzlkOTZjZjBkMWZmZjhmIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NzE0MiwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTU4MX0.aaYT_LZ9Ji7wKZmXIiALLjB8yMeM2-QS-GxnVXJbqe4",
+    "name": "minhduc⁰⁰⁷⁴²",
+    "password": "m_2ZOV7_BY_SPIDEERIO_GAMING_KID1R",
+    "date_time": "2025-11-19 10:26:22",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297347145,
+    "account_id": "13901442043",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0MjA0Mywibmlja25hbWUiOiJtaW5oZHVj4oG34oG5wrnigbnigbUiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjY2MjNiZjI5YWNkZDRlODNlOWUyOTRlNzI0Mzk5MzhmIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NzE0NSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTU4MX0.uY8Qki6wyaSXR3pu85oQzZhHxNUME9DyuZgV2A-KS0w",
+    "name": "minhduc⁷⁹¹⁹⁵",
+    "password": "m_VY05D_BY_SPIDEERIO_GAMING_MSPQG",
+    "date_time": "2025-11-19 10:26:23",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297347211,
+    "account_id": "13901442341",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0MjM0MSwibmlja25hbWUiOiJtaW5oZHVjwrnigbjigbDigbnigbUiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjliNDY3MWFiMzIyMjNhOGUyMjA1YTcwZGFlMTNkMzQ2IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NzIxMSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTU4NH0.7fH-vKF54TNGnuC0MUCUYAoZxvlneEQXDVGuJ63DM34",
+    "name": "minhduc¹⁸⁰⁹⁵",
+    "password": "m_EOOSV_BY_SPIDEERIO_GAMING_NC55F",
+    "date_time": "2025-11-19 10:26:26",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297347234,
+    "account_id": "13901442558",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0MjU1OCwibmlja25hbWUiOiJtaW5oZHVj4oG34oG24oG14oG04oG5Iiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiI2NmE0ZTUyMzdmOGRhYzlhN2FkNTQwNzJiZTA0ZTdkYSIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDcyMzQsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTE1ODZ9.fckDlO7bKYvJ2qnywFrwXj0kZt46dihnNRgklp_qSMA",
+    "name": "minhduc⁷⁶⁵⁴⁹",
+    "password": "m_BFCSM_BY_SPIDEERIO_GAMING_HPFJF",
+    "date_time": "2025-11-19 10:26:28",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297347243,
+    "account_id": "13901442645",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0MjY0NSwibmlja25hbWUiOiJtaW5oZHVj4oG04oG1wrnigbTCuSIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiZmI3YmEzMjIzMzg3NTliMmFmYjkxZGRjYzUwMTUwOGUiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ3MjQzLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNTg3fQ.8XdgSs8PieFwNkQA9WcnMDvOXtFRp0cLJn1g1Z_j4mE",
+    "name": "minhduc⁴⁵¹⁴¹",
+    "password": "m_SAFBA_BY_SPIDEERIO_GAMING_3D2M8",
+    "date_time": "2025-11-19 10:26:29",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297347268,
+    "account_id": "13901442845",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0Mjg0NSwibmlja25hbWUiOiJtaW5oZHVj4oGw4oG0wrnCueKBtSIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiM2VjOGY1OTA5YTZkMDJjNDQ3NmM2ODU0YmE1MDhkOGYiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ3MjY4LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNTg5fQ.aonXNU94P2IkpKnrEOdyslHpqXrivJU-BpRiOwvNt6s",
+    "name": "minhduc⁰⁴¹¹⁵",
+    "password": "m_TAB1K_BY_SPIDEERIO_GAMING_V7UD8",
+    "date_time": "2025-11-19 10:26:31",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297347330,
+    "account_id": "13901443089",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0MzA4OSwibmlja25hbWUiOiJtaW5oZHVjwrLigbfigbTCsuKBtCIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiYzg3MmQ1YWZlN2IyNTI3NjMwMzMyYTUxMzQ3MjcxZDIiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ3MzMwLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNTkyfQ.uP3F5E1ae85xlCGpGhJuHNzyDHLArlPuzjcnv-Z-4Mk",
+    "name": "minhduc²⁷⁴²⁴",
+    "password": "m_A4UWT_BY_SPIDEERIO_GAMING_ICAW0",
+    "date_time": "2025-11-19 10:26:33",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297347336,
+    "account_id": "13901443204",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0MzIwNCwibmlja25hbWUiOiJtaW5oZHVj4oG04oG2wrnigbnigbgiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjU3MjY3ZTk1YjRjNDY2ZmVlZDRmYjRkZGMxZDA3ZjJlIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NzMzNiwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTU5M30.B0aa4CzRTrT0WDSqqDG-cq9hs6XO3p8817bs5ZjjrRQ",
+    "name": "minhduc⁴⁶¹⁹⁸",
+    "password": "m_4VI40_BY_SPIDEERIO_GAMING_U1EGJ",
+    "date_time": "2025-11-19 10:26:35",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297347386,
+    "account_id": "13901443444",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0MzQ0NCwibmlja25hbWUiOiJtaW5oZHVjwrPigbfCs-KBueKBtiIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiY2Y1MTMxYTYyZTk1MjBiYzc3N2Y1MzUyMTY5ZTgxYzYiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ3Mzg2LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNTk1fQ.2JeQ4f8yGaiAmL-NZ2FspptIHE62gNPUJMZHFwDuJTU",
+    "name": "minhduc³⁷³⁹⁶",
+    "password": "m_CXROW_BY_SPIDEERIO_GAMING_2JJLP",
+    "date_time": "2025-11-19 10:26:37",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297347422,
+    "account_id": "13901443652",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0MzY1Miwibmlja25hbWUiOiJtaW5oZHVj4oG04oG14oG54oG5wrIiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjU2ZDgxZTg2ZjNmZDIyNWE3MGQ1YmNkNzYzOWY2MGRjIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0NzQyMiwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTU5N30.vfevEEaW4TvD2sefUUKCwUhXOZrngKsOsx6bq6OzpdM",
+    "name": "minhduc⁴⁵⁹⁹²",
+    "password": "m_M7ZG0_BY_SPIDEERIO_GAMING_HFNH4",
+    "date_time": "2025-11-19 10:26:38",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297347939,
+    "account_id": "13901446390",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0NjM5MCwibmlja25hbWUiOiJtaW5oZHVj4oG34oG14oG54oG14oG1Iiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiJlZTY3ODk3YzJkM2YzYzZkN2YwM2JhNGMyMzZjYmJmYyIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDc5MzksInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTE2MjV9.5z2KxaMvMRP0ewkE-2mLbtmOqgGkgaUUtbBVIdViIgc",
+    "name": "minhduc⁷⁵⁹⁵⁵",
+    "password": "m_IF2EG_BY_SPIDEERIO_GAMING_WBHTV",
+    "date_time": "2025-11-19 10:27:06",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297347968,
+    "account_id": "13901446488",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0NjQ4OCwibmlja25hbWUiOiJtaW5oZHVj4oG34oG3wrLCs-KBtyIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiZDU4NjU2YjNkZGZhY2U5YWQ4ZWRjYWI4NTQyNTBkN2QiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ3OTY4LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNjI2fQ.zVS5TCLoe70XL-yqfGUWOKiO1GDpqxPwOQVHYyrwE_U",
+    "name": "minhduc⁷⁷²³⁷",
+    "password": "m_MLUU2_BY_SPIDEERIO_GAMING_4QZ5C",
+    "date_time": "2025-11-19 10:27:07",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297347970,
+    "account_id": "13901446607",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0NjYwNywibmlja25hbWUiOiJtaW5oZHVjwrnCsuKBuOKBueKBtyIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiOTkwYTYxOTI5ODllODdiM2ViMmUyY2ZiYzFkOGUwMWEiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ3OTcwLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNjI3fQ.oooF3bo8Ar4UyInFoV7OH5vzXZqGNJ9L6y3DwYsVAmk",
+    "name": "minhduc¹²⁸⁹⁷",
+    "password": "m_C6OF1_BY_SPIDEERIO_GAMING_J1KK2",
+    "date_time": "2025-11-19 10:27:09",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297348036,
+    "account_id": "13901446827",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0NjgyNywibmlja25hbWUiOiJtaW5oZHVjwrPigbXigbDCsuKBtCIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiY2ZlNzlhOGI0M2FlODdiZGU2YmNlMzE4MGY5MWMyNzYiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ4MDM2LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNjMwfQ.qOESLYoyhVENptuIZMLd0aOYCErrrgOuvvX2Y-l-Mlk",
+    "name": "minhduc³⁵⁰²⁴",
+    "password": "m_Y6AHX_BY_SPIDEERIO_GAMING_PHQ9A",
+    "date_time": "2025-11-19 10:27:12",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297348075,
+    "account_id": "13901447006",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0NzAwNiwibmlja25hbWUiOiJtaW5oZHVj4oG44oG24oGw4oG04oG5Iiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiJiZDU2NzkxNzQyYzkxYTZmZWU0YTk1YjJjMzQ0NDA2NSIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDgwNzUsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTE2MzJ9.dptaEXJMpwB0pRu9O14gSporTv8esNGXIkZTH6ox3Mo",
+    "name": "minhduc⁸⁶⁰⁴⁹",
+    "password": "m_DLLZS_BY_SPIDEERIO_GAMING_4Q0PD",
+    "date_time": "2025-11-19 10:27:13",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297348089,
+    "account_id": "13901447037",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0NzAzNywibmlja25hbWUiOiJtaW5oZHVj4oG4wrnigbXCueKBtyIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiMDdhODlmMTI2ZTI5NGQ4YTM3MTJlNWRhYTY0ZGI2ZWQiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ4MDg5LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNjMyfQ.g7Vdh80OtVhjeHiszYtOTEyqIk6uDZp1JBOs-HKdEG0",
+    "name": "minhduc⁸¹⁵¹⁷",
+    "password": "m_1EP4X_BY_SPIDEERIO_GAMING_HR6PB",
+    "date_time": "2025-11-19 10:27:14",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297348148,
+    "account_id": "13901447264",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0NzI2NCwibmlja25hbWUiOiJtaW5oZHVjwrPigbjigbfigbXigbkiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjFlODVkMzBjNTQ2MWEwZWY4YjU1N2Y5OTI5ZTllMTc4IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0ODE0OCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTYzNX0.B613oXsjmXQ0wmYx29B3FN_p5Zh__I_JCzF-y5mcwnw",
+    "name": "minhduc³⁸⁷⁵⁹",
+    "password": "m_DZLED_BY_SPIDEERIO_GAMING_4D1GB",
+    "date_time": "2025-11-19 10:27:16",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297348186,
+    "account_id": "13901447514",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0NzUxNCwibmlja25hbWUiOiJtaW5oZHVj4oG44oG14oG5wrnCsyIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiYmFlNDc4YjkzNmYzZjUyYzU5MDZmMzZhMDE0MWQzODEiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ4MTg2LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNjM3fQ.gaf-OaGzNF2oefo1RrZrlp3mjf45tn7qZr5rF5oOfHk",
+    "name": "minhduc⁸⁵⁹¹³",
+    "password": "m_AZ73L_BY_SPIDEERIO_GAMING_R46BB",
+    "date_time": "2025-11-19 10:27:19",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297348185,
+    "account_id": "13901447544",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0NzU0NCwibmlja25hbWUiOiJtaW5oZHVj4oG34oG24oG54oG4wrMiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjY4ODRkOWExMDUwYjU1MjhhZTY2N2ZjNjk4ZDMwNDU0IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0ODE4NSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTYzOH0.BwdeSDMMvKGI_lHJ-Q4LTrtrR3MFiqyvhOsSdTBmd0k",
+    "name": "minhduc⁷⁶⁹⁸³",
+    "password": "m_EW85Q_BY_SPIDEERIO_GAMING_D2067",
+    "date_time": "2025-11-19 10:27:20",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297348236,
+    "account_id": "13901447779",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0Nzc3OSwibmlja25hbWUiOiJtaW5oZHVj4oG54oG04oG14oGw4oG2Iiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiJiMWM4ZWZhYWEzOGE5ZjcyZGNlOTUxNmU0ZDM4MTc2MSIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDgyMzYsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTE2NDB9.WVwfpjPwuOicuoFmzwcVKgUjjjOBSEEDaZ0qopRWR2g",
+    "name": "minhduc⁹⁴⁵⁰⁶",
+    "password": "m_XZ2MV_BY_SPIDEERIO_GAMING_A4FBG",
+    "date_time": "2025-11-19 10:27:22",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297348277,
+    "account_id": "13901448012",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0ODAxMiwibmlja25hbWUiOiJtaW5oZHVj4oGw4oG04oGw4oG0wrIiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6IjM5MGY1YjQ2NWZjNDViZWVhYmNjZDEzZTg2ODIzZWNkIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0ODI3NywicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTY0M30.UPKjimzuzileWbvIfVTdBRdghIO2RSf66O0Q0J355B4",
+    "name": "minhduc⁰⁴⁰⁴²",
+    "password": "m_LPRE5_BY_SPIDEERIO_GAMING_CETMV",
+    "date_time": "2025-11-19 10:27:25",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297348274,
+    "account_id": "13901448016",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0ODAxNiwibmlja25hbWUiOiJtaW5oZHVj4oG0wrnigbDigbnigbgiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImU3YjhiOGYxZTQ2NTI4NmQwN2MwYzg3YWQ3Nzk1ZTk0IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0ODI3NCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTY0M30.netWc5vGblqmdHKmkiF_Sa6IzFjuppPduc68R2CS64s",
+    "name": "minhduc⁴¹⁰⁹⁸",
+    "password": "m_B2VP1_BY_SPIDEERIO_GAMING_CARNL",
+    "date_time": "2025-11-19 10:27:25",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297348342,
+    "account_id": "13901448266",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0ODI2Niwibmlja25hbWUiOiJtaW5oZHVj4oG44oG14oG34oG24oGwIiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiJhMTk2OTc0YzU4YWMzODRkOWFjNjJkZjI5MTZhMDg0ZSIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDgzNDIsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTE2NDZ9.icPWdxIQrdqA2mPkbp6S3-PkXXfIfyH8Au6XGUiDD_s",
+    "name": "minhduc⁸⁵⁷⁶⁰",
+    "password": "m_Z5TS9_BY_SPIDEERIO_GAMING_OH5PH",
+    "date_time": "2025-11-19 10:27:28",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297348381,
+    "account_id": "13901448458",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0ODQ1OCwibmlja25hbWUiOiJtaW5oZHVjwrLCssKy4oG5wrkiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImI2YjgxYWQxYzE3ODRkOWUwOWU5YzljM2IyZjc0ZjQ0IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0ODM4MSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTY0OH0.bgTCh9zEwU5wb1jZ9XyvLrXglSFm9A2EXoAGMzrGL0w",
+    "name": "minhduc²²²⁹¹",
+    "password": "m_TDZ9K_BY_SPIDEERIO_GAMING_NA1Q6",
+    "date_time": "2025-11-19 10:27:30",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297348380,
+    "account_id": "13901448530",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0ODUzMCwibmlja25hbWUiOiJtaW5oZHVj4oG5wrLigbXigbXigbciLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImQxYmYzMDdmMWM4ZDk4NDVhMTdhYTk0NmFlZmUwZWMyIiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0ODM4MCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTY0OX0.KZhRbo7XBowkpOlU2l0DtW6wZqaOEaUwM2xkAo5ZeVw",
+    "name": "minhduc⁹²⁵⁵⁷",
+    "password": "m_RM9MR_BY_SPIDEERIO_GAMING_T8VG9",
+    "date_time": "2025-11-19 10:27:30",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297348433,
+    "account_id": "13901448731",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0ODczMSwibmlja25hbWUiOiJtaW5oZHVj4oG5wrLigbbigbbigbYiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6Ijg0ZThiNWYzMzE5ODQ5ZDE2NDkzNTgyNzc4MmFlNDE0IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0ODQzMywicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTY1MX0.h8Qt-bwRuew6ZMWe-xVSw8vcr67FTLmEP00-sJuvZ6w",
+    "name": "minhduc⁹²⁶⁶⁶",
+    "password": "m_QGGK1_BY_SPIDEERIO_GAMING_3QUCX",
+    "date_time": "2025-11-19 10:27:32",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297348474,
+    "account_id": "13901449047",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0OTA0Nywibmlja25hbWUiOiJtaW5oZHVj4oG4wrnigbXCs8K5Iiwibm90aV9yZWdpb24iOiJTRyIsImxvY2tfcmVnaW9uIjoiIiwiZXh0ZXJuYWxfaWQiOiI4NGQwZTZhZDRlMGM5ZDYyNTI5MzUzOTFiMmMyNmUwYiIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMTQuMTMiLCJlbXVsYXRvcl9zY29yZSI6MTAwLCJpc19lbXVsYXRvciI6dHJ1ZSwiY291bnRyeV9jb2RlIjoiVk4iLCJleHRlcm5hbF91aWQiOjQyOTczNDg0NzQsInJlZ19hdmF0YXIiOjEwMjAwMDAwNywic291cmNlIjowLCJsb2NrX3JlZ2lvbl90aW1lIjowLCJjbGllbnRfdHlwZSI6Miwic2lnbmF0dXJlX21kNSI6Ijc0MjhiMjUzZGVmYzE2NDAxOGM2MDRhMWViYmZlYmRmIiwidXNpbmdfdmVyc2lvbiI6MSwicmVsZWFzZV9jaGFubmVsIjoiYW5kcm9pZCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTEiLCJleHAiOjE3NjM1NTE2NTR9.u90uWNA0in3n0UGymc9PgpuHKmhrWQjqtP67UkoiwRw",
+    "name": "minhduc⁸¹⁵³¹",
+    "password": "m_LHR7K_BY_SPIDEERIO_GAMING_1A0NS",
+    "date_time": "2025-11-19 10:27:36",
+    "region": "VN",
+    "thread_id": 2
+  },
+  {
+    "uid": 4297348470,
+    "account_id": "13901449048",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0OTA0OCwibmlja25hbWUiOiJtaW5oZHVj4oG24oG1wrPigbfigbUiLCJub3RpX3JlZ2lvbiI6IlNHIiwibG9ja19yZWdpb24iOiIiLCJleHRlcm5hbF9pZCI6ImExMzQ1NmZjN2QyMzQ1NDhjOTMxZmYzNThmMDBmN2M4IiwiZXh0ZXJuYWxfdHlwZSI6NCwicGxhdF9pZCI6MSwiY2xpZW50X3ZlcnNpb24iOiIxLjExNC4xMyIsImVtdWxhdG9yX3Njb3JlIjoxMDAsImlzX2VtdWxhdG9yIjp0cnVlLCJjb3VudHJ5X2NvZGUiOiJWTiIsImV4dGVybmFsX3VpZCI6NDI5NzM0ODQ3MCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjoxLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1MSIsImV4cCI6MTc2MzU1MTY1NH0.6jj-Yi9M6dYosQVvylgjsyvBRemVfX56h5LZsMUEbTo",
+    "name": "minhduc⁶⁵³⁷⁵",
+    "password": "m_ROC11_BY_SPIDEERIO_GAMING_G2NBC",
+    "date_time": "2025-11-19 10:27:36",
+    "region": "VN",
+    "thread_id": 1
+  },
+  {
+    "uid": 4297348522,
+    "account_id": "13901449253",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0OTI1Mywibmlja25hbWUiOiJtaW5oZHVjwrnigbnigbTigbjCuSIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiMTM1MzBjYWI0ZTlkNDg0YWQyNTgxZDdmMGUzOWI4ZDIiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ4NTIyLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNjU2fQ.YeLOUvETALSoqgUf-_9G5u_C-eEl0rsF79yPcylFp7U",
+    "name": "minhduc¹⁹⁴⁸¹",
+    "password": "m_4B63S_BY_SPIDEERIO_GAMING_Z322Z",
+    "date_time": "2025-11-19 10:27:38",
+    "region": "VN",
+    "thread_id": 3
+  },
+  {
+    "uid": 4297348568,
+    "account_id": "13901449588",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50X2lkIjoxMzkwMTQ0OTU4OCwibmlja25hbWUiOiJtaW5oZHVj4oGwwrPigbXCsuKBuCIsIm5vdGlfcmVnaW9uIjoiU0ciLCJsb2NrX3JlZ2lvbiI6IiIsImV4dGVybmFsX2lkIjoiODRmMWU0MDRlMzRjNTNhMTA2Yjg2NWE2NzI4ZTQxMTgiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTE0LjEzIiwiZW11bGF0b3Jfc2NvcmUiOjEwMCwiaXNfZW11bGF0b3IiOnRydWUsImNvdW50cnlfY29kZSI6IlZOIiwiZXh0ZXJuYWxfdWlkIjo0Mjk3MzQ4NTY4LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6MCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjEsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjUxIiwiZXhwIjoxNzYzNTUxNjU5fQ.b0Yr0U73BDrJ198TV8yn-Z2JQiogfSngn8eOH_9uMf8",
+    "name": "minhduc⁰³⁵²⁸",
+    "password": "m_VNGUO_BY_SPIDEERIO_GAMING_7N19A",
+    "date_time": "2025-11-19 10:27:41",
+    "region": "VN",
+    "thread_id": 2
+  }
+]
